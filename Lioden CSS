@@ -116,23 +116,23 @@ and how many days a lioness has left until heat in caves
 .navbar li a:hover affects when you hover over a section of your navbar  */
  
 .topbar {
-background: #HEX !important;
-color: #HEX !important;
+background: #316e87 !important;
+color: #adc3cc !important;
 border: none !important;
 border-radius: 0px !important;  }
 
 .badge {
-background: #HEX !important;
-color: #HEX !important; }
+background: #316e87 !important;
+color: #adc3cc !important; }
  
 .navbar {
-background: #HEX !important;
-color: #HEX !important;
+background: #316e87 !important;
+color: #adc3cc !important;
 border: none !important;
 border-radius: 0px !important; }
 
 .navbar li a:hover {
-background: #HEX !important;
+background: #4aa8cf !important;
 color: #e4a574 !important; }
 
 /* This is mobile collapable navbar color changes.
@@ -153,8 +153,8 @@ border-top: none !important; }
 /* Bookmark Bar - aka breadcrumb, this is where your link path is shown */
 
 .breadcrumb {
-background: #HEX !important;
-color: #HEX !important;
+background: #fafafa !important;
+color: #030303 !important;
 border: none !important;
 border-radius: 0px !important;} 
 .breadcrumb .active {
@@ -175,14 +175,14 @@ border: none !important;
 border-radius: 0px !important;
 text-align: center !important;  }
 .alert-warning {
-background: #HEX !important;
-color: #HEX !important;}
+background: #eba4cc !important;
+color: #fafafa !important;}
 .alert-danger {
-background: #HEX !important;
-color: #HEX !important;}
+background: #eba4cc !important;
+color: #fafafa !important;}
 .alert-success {
-background: #HEX !important;
-color: #HEX !important;}
+background: #5c9c87 !important;
+color: #fafafa !important;}
  
 
 /*COMMENT BOX 
@@ -197,10 +197,10 @@ If you want the flippy floppy colors, where one is a little darker than the othe
 */
 
 div#commentBox {
-background: #HEX !important;
+background: #07485e !important;
 border: none !important;
 border-radius: 0px !important;
-color: #HEX !important;}
+color: #fafafa !important;}
 	
 .comment {     
 background: #HEX !important;
@@ -213,10 +213,10 @@ text-align: center !important;}
 color: #HEX !important; }
 
 input.bad {
-background: #HEX !important;
+background: #400423 !important;
 color: #HEX !important;}
 input.bad a {
-color: #HEX !important; }
+color: #fafafa !important; }
 
 table#player.table hr {
 display: none !important; }
@@ -231,8 +231,8 @@ on the right side of your page, so where your exp, impression, etc. bars
 are contained, where your event currency is displayed, etc. */
  
 .panel {
-background: #HEX !important;
-color: #HEX !important;
+background: #316e87 !important;
+color: #fafafa !important;
 border: none !important;
 border-radius: 0px !important;
 box-shadow: none !important;  }
@@ -243,7 +243,7 @@ to the colors you put here.
 Bars will also inherit the border-radius value from this one, so it's
 not needed to specify border-radius for all bars. */
 .progress-bar {
-background: #HEX !important; 
+background: #60d0fc !important; 
 border-radius: 0px !important; }
 
 /* ENERGY */ .progress-bar-warning { 
@@ -262,8 +262,8 @@ color: #HEX !important; }
 
 /* This is the background of the progress bars, aka the empty part. */
 .progress {
-background:  #HEX;
-color: #HEX !important;
+background:  #316e87;
+color: #fafafa !important;
 border-radius: 0px !important;  }
  
 /* CHAT 
@@ -372,8 +372,8 @@ th is every other header on your den, like sparring table, reclaim left lions,
 edit details, etc. */
 
 .top, .bottom, th {
-background: #HEX !important;
-color: #HEX !important;
+background: #316e87 !important;
+color: #fafafa !important;
 border: none !important;
 border-radius: 0px !important; }
 
@@ -383,15 +383,15 @@ info about your den, like your territory, your king's stats, etc.
 .inner-table .right is used by the boxes next to the king's info, that displays the actual info. */
  
 .table .left {
-background: #HEX;
+background: #316e87;
 border-radius: 0px !important; }
 
 .inner-table .left {
-background: #HEX !important;
+background: #316e87 !important;
 border-radius: 0px !important;  }
 
 .inner-table .right {
-background: #HEX !important;
+background: #316e87 !important;
 border-radius: 0px !important; 
 color: #HEX !important; } 
 
